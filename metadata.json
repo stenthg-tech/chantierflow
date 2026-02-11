@@ -1,0 +1,7 @@
+{
+  "name": "ChantierFlow - Suivi de Réserves",
+  "description": "Une application mobile-first pour le suivi des réserves et l'avancement des travaux sur chantier.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,26 @@
+
+# Dépendances
+node_modules/
+.pnp
+.pnp.js
+
+# Tests
+coverage/
+
+# Production
+build/
+dist/
+
+# Divers
+.DS_Store
+*.log
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
